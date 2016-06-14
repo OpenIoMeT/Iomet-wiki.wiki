@@ -1,4 +1,5 @@
-# OpenIoMeT - Open Internet of Medical Things
+# OpenIoMeT
+OpenIoMeT stands for Open Internet of Medical Things. This page provides an overview for this open source project. 
 ## Background
 With the aging population worldwide, there has been a rapid increase of dependent patients who are either bed or house bound. More and more services are provided by hospitals and health-care organizations and allow doctors to provide diagnosis in patients' places in a regular basis. But the frequency is not high enough to provide timely diagnosis based on latest update of health condition. It brings us the idea to implement a cloud based system that can monitor health condition of users and allows doctors to provide timely diagnosis.
 ![](https://wiki.mozilla.org/images/a/a1/EirProblemsSolutions.png)
