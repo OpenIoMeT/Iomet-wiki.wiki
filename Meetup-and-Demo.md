@@ -1,3 +1,9 @@
+## 2016 Hong Kong Open Source Conference
+We were invited to present this project in [Hong Kong Open Source Conference 2016](http://2016.opensource.hk/topics/mozilla-eir-bring-medical-devices-into-the-world-of-web/). The speech was hosted by [Kai-Chih Hu](https://www.linkedin.com/in/kaichih) at Cyberport, Hong Kong. [The slide](https://docs.google.com/presentation/d/12z1SOqWuONSDWjqIbeZ6lcCSJnrvY8h3g4bwI7Q1C9Y/edit#slide=id.g8392952c5_1_0) is also available online. 
+
+![OpenIoMeT project in HKOSCON 2016](https://photos-2.dropbox.com/t/2/AAB7eb5xhsYdLkQFI4IpCb9YceV-XIZsiyu4pexMyatkrw/12/13337239/jpeg/32x32/3/1472961600/0/2/2016-HKOSCON.jpg/EO-W9AkYlOsBIAIoAg/Ucq6VKAgfECe187dOBqzfdhr0ZzJxwDJudlguAJb9oE?size_mode=3&dl=0&size=2048x1536)
+_OpenIoMeT project in HKOSCON 2016_
+
 ## 2016 London
 In order to identify most valuable user stories and include them into our first demo in the future, we collect most significant pain points, prioritize them, and then pick 4 of them based on technical evaluation and also the major concept of this project. We put all our meeting notes regarding to the demo online. 4 chosen user scenarios are:
 
