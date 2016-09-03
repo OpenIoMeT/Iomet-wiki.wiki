@@ -34,3 +34,23 @@ Signaling server and WebRTC. We are also considering to facilitate a direct comm
 [2] http://www.openmhealth.org/documentation/#/schema-docs/schema-design-principles
 
 [3] http://www.html5rocks.com/en/tutorials/webrtc/basics/#toc-signaling
+
+## Data Source
+Based on the architecture and concepts above, we can conclude the following items as the data sources:
+1. Geolocation based data.
+2. Medical records, diagnosis and prescription from hospitals and doctors.
+3. Raw data from 3rd party medical devices.
+
+To get geolocation based data, geolocation module and corresponding available APIs from other services(for example, Google Map APIs) are required. For diagnosis and prescription, we need to work on a better way and see how to integrate with existed systems in hospitals. For raw data from 3rd party medical devices, we proposed to use Simmer from mHealth to integrate with 3rd party medical devices.
+
+## Vital Signs
+Sandraghassen S Pillai [Ganesh] helped to start to identify vital signs by doing a survey with doctors. The following vital signs are identified as the most important factors and also the valuable data source we are looking for:
+1. Blood Pressure
+2. Pulse
+3. Temperature
+4. Respiratory Rate
+5. Oxygen Saturation
+6. Cardiac Rhythm
+7. Blood Sugar Level
+
+Further survey with more doctors and more advice are expected next.
