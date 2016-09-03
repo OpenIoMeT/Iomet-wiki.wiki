@@ -27,3 +27,6 @@ We won't host servers to keep data from patients. Instead, we initialize this pr
 
 ## Join Us!
 If you are interested in this project, join us! Please sign up your name [here](https://docs.google.com/spreadsheets/d/1kWzx8lcZcOLkVB2Ie79zzVNHWEIt9mUL7jgWOkeD3i4/edit#gid=0). Please input your name, email, skills, and your country/timezone, then we will know how we can work together. Also, please subscribe our mailing list here: https://groups.google.com/forum/#!forum/open-iomet
+We also have gitter chat room here: 
+https://gitter.im/OpenIoMeT
+You may get quick answers from the gitter room. 
