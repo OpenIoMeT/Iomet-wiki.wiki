@@ -30,3 +30,6 @@ If you are interested in this project, join us! Please sign up your name [here](
 
 We also have gitter chat room here: 
 https://gitter.im/OpenIoMeT. You may get quick answers from the gitter room. 
+
+## Regular Meetings
+We are going to have our regular meetings happen at 5pm(GMT+8) every Friday. The meeting channel is in the [Skype Group. ](https://join.skype.com/ccWbIRaE5vbw). Welcome to join us! 
