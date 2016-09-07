@@ -1,7 +1,7 @@
 ## 2016 Hong Kong Open Source Conference
 We were invited to present this project in [Hong Kong Open Source Conference 2016](http://2016.opensource.hk/topics/mozilla-eir-bring-medical-devices-into-the-world-of-web/). The speech was hosted by [Kai-Chih Hu](https://www.linkedin.com/in/kaichih) at Cyberport, Hong Kong. [The slide](https://docs.google.com/presentation/d/12z1SOqWuONSDWjqIbeZ6lcCSJnrvY8h3g4bwI7Q1C9Y/edit#slide=id.g8392952c5_1_0) is also available online. 
 
-![OpenIoMeT project in HKOSCON 2016](https://photos-2.dropbox.com/t/2/AAB7eb5xhsYdLkQFI4IpCb9YceV-XIZsiyu4pexMyatkrw/12/13337239/jpeg/32x32/3/1472961600/0/2/2016-HKOSCON.jpg/EO-W9AkYlOsBIAIoAg/Ucq6VKAgfECe187dOBqzfdhr0ZzJxwDJudlguAJb9oE?size_mode=3&dl=0&size=2048x1536)
+![OpenIoMeT project in HKOSCON 2016](https://kaichihdotcom.files.wordpress.com/2016/06/13475010_10208305865838279_9098804336911208852_o.jpg?w=1108)
 _OpenIoMeT project in HKOSCON 2016_
 
 ## 2016 London
@@ -21,7 +21,7 @@ Then, we proposed to have the following demo scripts to represent the main idea 
 ## 2015 Orlando
 At 9am on December 11th 2015, we hosted a session in Mozilla Orlando Work Week. In this session, we had an overview of this program, and talked about the user stories, and the next plan.
 
-![](https://photos-6.dropbox.com/t/2/AAAHnq5mPiMp9Z1gADdSUhBGNPOjxymhhxCN8j9Uwf1MWQ/12/13337239/jpeg/32x32/3/1472958000/0/2/FxOS-medical-Orlando.JPG/EO-W9AkYkOsBIAIoAg/PMD1xgkvk65iyk6E-ra-xgRdagZHfQVTIJKFTWDAK_0?size_mode=3&dl=0&size=2048x1536)
+![](https://wiki.mozilla.org/images/thumb/d/dc/FxOS-medical-Orlando.JPG/1600px-FxOS-medical-Orlando.JPG)
 _Meetup @ Orlando, September 2015_
 
 After Orlando Work Week, we plan to refine user stories based on all comments that we collected during the Orlando Work Week. 
