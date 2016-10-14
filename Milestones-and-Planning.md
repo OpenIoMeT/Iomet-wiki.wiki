@@ -2,6 +2,8 @@
 We plan to use "milestone" tagging in Github to manage our deliverables in each milestone. The idea is to submit issues(tasks) to Github and tag milestone on it to reflect which timeline we target to finish. Each milestone should have a specific theme or topic that brings us a centralized direction. 
 
 ## Milestone 1: Basic Project Framework ##
+> Timeline: September 31, 2016
+
 The idea in this milestone is to have the basic framework ready for us to continue the project. For example, how to manage the project, how should we have regular meetings and etc. To propose next few milestones. We have identified totally 13 issues in this milestone. [Completed issues are listed here](https://github.com/OpenIoMeT/Iomet-wiki/milestone/2?closed=1). 
 
 What we have achieved includes: <br>
